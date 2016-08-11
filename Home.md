@@ -1,1 +1,1 @@
-Welcome to the Icthus wiki. If you're interested in contributing to Icthus, take a look at the table of contents, and feel free to message me or open an issue if you have any questions.
+Welcome to the Icthus wiki. If you're interested in contributing to Icthus, read the [guidelines for contributing](https://github.com/icthus/icthus-ios/blob/master/README.md#contributing), take a look at the table of contents, and feel free to message me or open an issue if you have any questions.
