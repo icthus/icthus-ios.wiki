@@ -1,1 +1,1 @@
-Welcome to the icthus-ios wiki!
+Welcome to the Icthus wiki. If you're interested in contributing to Icthus, take a look at the table of contents, and feel free to message me or open an issue if you have any questions.
